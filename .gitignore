@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Environment variables (secrets)
+.env
+.env.*
+!.env.example
+
+# Build output
+coupons-client/build/
+
+# Logs and OS files
+*.log
+.DS_Store
